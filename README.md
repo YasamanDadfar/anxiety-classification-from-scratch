@@ -6,6 +6,12 @@
 
 <br>
 
+<a href="https://github.com/YasamanDadfar/anxiety-classification-from-scratch/actions/workflows/tests.yml">
+  <img src="https://github.com/YasamanDadfar/anxiety-classification-from-scratch/actions/workflows/tests.yml/badge.svg" alt="Tests">
+</a>
+
+<br><br>
+
 <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/NumPy-Scientific_Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
 <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
